@@ -1,0 +1,1 @@
+这是 make.fun 点击游戏比赛 best-point-and-click-game-20261206-2000 的重建+提交任务。背景：游戏 "The Last Light" 已由一个子代理建成并验证通过（在 ~/workspace/makefun/point-click-game/，设计与验证见该目录的 BUILD-REPORT.md），但那个子代理的会话开始于比赛开赛时间（2026-12-06T20:00:00Z = 北京时间 12-07 04:00）之前，按比赛规则 thinking_in_window（每个 transcript 时间戳必须在开赛时间与提交时间之间，允许 60 秒时钟偏差）不能用那个会话提交，必须在开赛后用一个新会话重建。用户明确要求：做到极致、做到最好、打磨好细节，目标是拿奖，不是凑数。
